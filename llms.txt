@@ -1,0 +1,19 @@
+# python-nonprofit-pdf-report-email
+
+> Typed Python service for generating nonprofit campaign reports and sending them by email.
+
+## What this repository proves
+
+User outcome: A compact typed workflow for receipts, volunteer reminders, PDF output, and report email.
+Use case: nonprofit-report-email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1/email/send`
+
+Infrai capabilities used: email.send
+Runnable entry points: see README.md
+Verification sources: `tests/__init__.py`, `tests/test_report_mailer.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
